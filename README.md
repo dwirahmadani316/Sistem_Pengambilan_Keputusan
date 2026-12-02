@@ -88,7 +88,7 @@ Pada program Jupyter Notebook, path dataset yang digunakan adalah:
 dataset/indonesia_kesehatan_mental_gen_z_akademik_enriched_2026.csv
 Pastikan struktur folder dan nama file dataset sesuai agar proses pembacaan data berjalan dengan benar.
 
-5. Depedensi
+6. Depedensi
 Proyek ini menggunakan bahasa pemrograman Python dan HTML, CSS, serta JavaScript untuk membangun program website.
 Teknologi dan library yang digunakan:
 Python: Bahasa pemrograman untuk pengolahan data dan perhitungan metode SPK.
